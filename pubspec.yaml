@@ -18,6 +18,7 @@ dependencies:
   gal: ^3.0.2
   share_plus: ^13.3.1
   flutter_launcher_icons: ^0.14.4
+  hugeicons_pro: ^0.0.3
 
 dev_dependencies:
   flutter_test:
@@ -37,3 +38,8 @@ flutter:
 
   assets:
     - assets/icons/
+
+  fonts:
+    - family: AtkinsonHyperlegibleNext
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegibleNext-VariableFont_wght.ttf

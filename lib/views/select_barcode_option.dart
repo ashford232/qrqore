@@ -12,7 +12,7 @@ class SelectBarcodeOption extends StatelessWidget {
         backgroundColor: Theme.of(context).colorScheme.surface,
       ),
       body: Padding(
-        padding: const EdgeInsets.all(8.0),
+        padding: const EdgeInsets.all(16),
         child: Column(
           children: [
             Expanded(
@@ -45,33 +45,48 @@ class SelectBarcodeOption extends StatelessWidget {
   }) {
     final colors = Theme.of(context).colorScheme;
     return Card(
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4)),
+      clipBehavior: .antiAlias,
       color: colors.surfaceContainerHigh,
       elevation: 0,
-      child: InkWell(
-        borderRadius: BorderRadius.circular(4),
-        onTap: () {
-          Navigator.of(context).push(
-            MaterialPageRoute(
-              builder: (_) =>
-                  AddBarcodeContent(type: type, title: text, option: option),
-            ),
-          );
-        },
-        child: Padding(
-          padding: const EdgeInsets.all(8.0),
-          child: Row(
-            children: [
-              Icon(icon, size: 25),
-              const SizedBox(width: 10),
-              Text(text, style: TextStyle(fontSize: 22)),
-            ],
+      child: Column(
+        children: [
+          ListTile(
+            leading: Icon(icon),
+            title: Text(text),
+            trailing: const Icon(Icons.chevron_right, size: 18),
+
+            onTap: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => AddBarcodeContent(
+                    type: type,
+                    title: text,
+                    option: option,
+                  ),
+                ),
+              );
+            },
           ),
-        ),
+        ],
       ),
     );
   }
 }
+
+// Card(
+//             elevation: 0,
+//             color: colors.surfaceContainerLow,
+//             child: Column(
+//               children: [
+//                 ListTile(
+//                   leading: const Icon(Icons.description_outlined),
+//                   title: const Text('Licenses'),
+//                   trailing: const Icon(Icons.chevron_right, size: 18),
+//                   onTap: () => showLicensePage(context: context),
+//                 ),
+//               ],
+//             ),
+//           ),
 
 List<QrOption> _options = [
   QrOption(title: 'Website', icon: Icons.language, type: QrContentType.website),

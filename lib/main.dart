@@ -28,12 +28,15 @@ class _QrQoreState extends State<QrQore> {
         colorSchemeSeed: Colors.blue,
         brightness: Brightness.light,
         useMaterial3: true,
+        fontFamily: 'AtkinsonHyperlegibleNext',
+
         appBarTheme: QrQore._appBarTheme,
       ),
       darkTheme: ThemeData(
         colorSchemeSeed: Colors.blue,
         brightness: Brightness.dark,
         useMaterial3: true,
+        fontFamily: 'AtkinsonHyperlegibleNext',
         appBarTheme: QrQore._appBarTheme,
       ),
       localizationsDelegates: [GlobalMaterialLocalizations.delegate],

@@ -8,16 +8,14 @@ class AboutPage extends StatelessWidget {
   static const String appVersion = '1.0.0';
   static const String buildNumber = '1';
 
-  static const String sourceCodeUrl =
-      'https://github.com/YOUR_USERNAME/YOUR_REPO';
-  static const String reportIssueUrl = '$sourceCodeUrl/issues';
-  static const String donateUrl = 'https://YOUR_DONATION_LINK';
+  static const String sourceCodeUrl = 'https://github.com/ashford232/qrqore';
+  static const String reportIssueUrl = 'https://wa.me/231880421012/';
+  static const String donateUrl = 'https://github.com/ashford232/';
 
   Future<void> _openLink(String url) async {
     final uri = Uri.parse(url);
-    if (await canLaunchUrl(uri)) {
-      await launchUrl(uri, mode: LaunchMode.externalApplication);
-    }
+
+    await launchUrl(uri, mode: LaunchMode.externalApplication);
   }
 
   @override
@@ -37,7 +35,13 @@ class AboutPage extends StatelessWidget {
               padding: const EdgeInsets.all(20),
               child: Column(
                 children: [
-                  Image.asset("assets/icons/app_icon.png"),
+                  Center(
+                    child: Image.asset(
+                      "assets/icons/app_icon.png",
+                      width: 100,
+                      height: 100,
+                    ),
+                  ),
                   const SizedBox(height: 12),
                   Text(
                     'QRQore',

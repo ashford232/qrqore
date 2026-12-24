@@ -1,3 +1,4 @@
+import 'package:hugeicons_pro/hugeicons.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_zxing/flutter_zxing.dart';
@@ -81,12 +82,12 @@ class _HomeState extends State<Home> {
             onPressed: () =>
                 Navigator.of(context)
                     .push(MaterialPageRoute(builder: (_) => AboutPage())),
-            icon: Icon(Icons.info_outline, fontWeight: .bold),
+            icon: Icon(HugeIconsStroke.informationCircle, fontWeight: .bold),
           ),
           IconButton(
             onPressed: () => Navigator.of(context)
                 .push(MaterialPageRoute(builder: (_) => SelectBarcodeOption())),
-            icon: Icon(Icons.add, fontWeight: .bold),
+            icon: Icon(HugeIconsStroke.pencilEdit02, fontWeight: .bold),
           ),
           const SizedBox(width: 12),
         ],
